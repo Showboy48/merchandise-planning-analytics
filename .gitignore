@@ -1,0 +1,12 @@
+# Power BI temporary files
+*.pbix.autosave
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Visual Studio Code settings
+.vscode/
